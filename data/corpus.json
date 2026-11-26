@@ -1,0 +1,362 @@
+[
+  {
+    "body": "The Enterprise plan is the most expensive plan and adds a dedicated success manager and a 99.9% uptime SLA. Every plan includes unlimited dashboards, email support, and access to the reporting API. The Starter plan is the cheapest plan and is aimed at small teams getting started with analytics. Annual billing gives you two months free on every plan, so Growth costs $790 per year instead of $948. Northwind Analytics has four paid plans: Starter at $29 per month, Growth at $79 per month, Pro at $199 per month, and Enterprise at $499 per month. You can switch plans at any time and the change is prorated to your next invoice.",
+    "id": "pricing-overview",
+    "title": "Northwind Analytics pricing plans overview",
+    "topic": "pricing"
+  },
+  {
+    "body": "Starter includes 3 seats, 10,000 events per month, and unlimited dashboards. Starter is the cheapest plan we offer and the best fit for a small team just getting started. The Starter plan costs $29 per month when billed monthly.",
+    "id": "pricing-starter",
+    "title": "Starter plan pricing",
+    "topic": "pricing"
+  },
+  {
+    "body": "Growth includes 10 seats, 100,000 events per month, and all Starter features plus funnels and cohorts. Growth is our most popular plan for teams that have outgrown Starter. The Growth plan costs $79 per month when billed monthly.",
+    "id": "pricing-growth",
+    "title": "Growth plan pricing",
+    "topic": "pricing"
+  },
+  {
+    "body": "Pro includes 25 seats, 1,000,000 events per month, and all Growth features plus SSO and audit logs. The Pro plan costs $199 per month when billed monthly. Pro is aimed at larger teams that need security controls and higher event volume.",
+    "id": "pricing-pro",
+    "title": "Pro plan pricing",
+    "topic": "pricing"
+  },
+  {
+    "body": "The Enterprise plan costs $499 per month when billed monthly. Enterprise includes unlimited seats, unlimited events, and all Pro features plus a dedicated success manager and a 99.9% uptime SLA. Enterprise is the most expensive plan and is priced for organisations with custom security and support needs.",
+    "id": "pricing-enterprise",
+    "title": "Enterprise plan pricing",
+    "topic": "pricing"
+  },
+  {
+    "body": "Growth on annual billing costs $790 per year instead of $948, and Starter costs $290 per year instead of $348. Annual billing is charged once a year on your signup anniversary and you can cancel at renewal. Paying annually gives you two months free on every plan.",
+    "id": "pricing-annual",
+    "title": "Annual billing discount",
+    "topic": "pricing"
+  },
+  {
+    "body": "When you exceed a limit the API returns HTTP 429 and a Retry-After header telling you how many seconds to wait. You can check your current usage in Settings, then API usage, where the dashboard shows requests used and requests remaining. Limits reset at midnight UTC and are counted per API key. The highest limit is the Pro plan at 100,000 requests per day, and the lowest limit is the Free plan at 100 requests per day. Enterprise plans have unlimited API requests. API rate limits depend on your plan: Free allows 100 requests per day, Starter allows 1,000 requests per day, Growth allows 10,000 requests per day, and Pro allows 100,000 requests per day.",
+    "id": "api_limits-overview",
+    "title": "API rate limits overview",
+    "topic": "api_limits"
+  },
+  {
+    "body": "The Free plan has the lowest API limit of any plan and is meant for trying out the API. The Free plan allows 100 API requests per day. Free plan limits reset at midnight UTC.",
+    "id": "api_limits-free",
+    "title": "Free plan API limit",
+    "topic": "api_limits"
+  },
+  {
+    "body": "The Starter plan allows 1,000 API requests per day. Starter API keys are counted separately per key and reset at midnight UTC. If you need more than 1,000 requests per day, upgrade to Growth.",
+    "id": "api_limits-starter",
+    "title": "Starter plan API limit",
+    "topic": "api_limits"
+  },
+  {
+    "body": "Growth is the most popular plan for teams calling the API from production code. Growth API usage is shown in the dashboard under Settings, then API usage. The Growth plan allows 10,000 API requests per day.",
+    "id": "api_limits-growth",
+    "title": "Growth plan API limit",
+    "topic": "api_limits"
+  },
+  {
+    "body": "The Pro plan allows 100,000 API requests per day. Pro has the highest API limit of the standard plans, and Enterprise is unlimited. Pro plan customers can request a limit increase from support if 100,000 requests per day is not enough.",
+    "id": "api_limits-pro",
+    "title": "Pro plan API limit",
+    "topic": "api_limits"
+  },
+  {
+    "body": "When you exceed either limit the API returns HTTP 429 with a Retry-After header in seconds. Wait for the number of seconds in Retry-After before retrying, and use exponential backoff for repeated 429 responses. In addition to the daily limit there is a burst limit of 10 requests per second.",
+    "id": "api_limits-burst",
+    "title": "API burst limits and 429 responses",
+    "topic": "api_limits"
+  },
+  {
+    "body": "Taxes such as VAT are added to your invoice based on your billing country. Invoices are issued on the first day of each billing month and charged to your card on file. You can pay by card or, on Pro and Enterprise, by invoice with net-30 terms. Failed payments are retried automatically after 3 days and again after 7 days before the account is paused. Plan changes are prorated: upgrading mid-month charges only the difference for the remaining days. Your billing history and all past invoices are available under Settings, then Billing.",
+    "id": "billing-overview",
+    "title": "Billing overview",
+    "topic": "billing"
+  },
+  {
+    "body": "You can download any invoice as a PDF from Settings, then Billing, then Invoice history. Each invoice lists the plan charge, any extra seats, and any overage fees for the period. Invoices are issued on the first day of each billing month.",
+    "id": "billing-invoices",
+    "title": "When invoices are issued",
+    "topic": "billing"
+  },
+  {
+    "body": "Pro and Enterprise customers can also pay by invoice with net-30 payment terms. Update your card from Settings, then Billing, then Payment method, and the change applies to the next invoice. You can pay by Visa, Mastercard, or American Express.",
+    "id": "billing-payment_methods",
+    "title": "Payment methods",
+    "topic": "billing"
+  },
+  {
+    "body": "If both retries fail, the account is paused until a valid payment method is added. If a payment fails, we retry the charge automatically after 3 days and again after 7 days. You get an email after each failed attempt telling you to update your payment method.",
+    "id": "billing-failed_payments",
+    "title": "Failed payments and retries",
+    "topic": "billing"
+  },
+  {
+    "body": "Upgrading mid-month charges only the price difference for the remaining days of the month, so the prorated charge covers just those days. Proration is calculated daily, so a prorated charge never bills you twice for the same day. Downgrading mid-month applies a credit for the unused days to your next invoice.",
+    "id": "billing-proration",
+    "title": "Proration when changing plans",
+    "topic": "billing"
+  },
+  {
+    "body": "VAT and other taxes are added to your invoice based on the billing country on your account. Enter a valid VAT number in Settings, then Billing, and VAT is removed from future invoices. Tax-exempt organisations can upload a certificate and we will stop charging tax.",
+    "id": "billing-taxes",
+    "title": "Taxes and VAT",
+    "topic": "billing"
+  },
+  {
+    "body": "Audit logs record every login, plan change, and data export, and are kept for 90 days on Pro and 365 days on Enterprise. SCIM user provisioning is available on Enterprise to sync users and groups from your identity provider. Two-factor authentication is available on every plan and can be enforced for a whole workspace on Pro and Enterprise. Role-based access control lets admins define editor and viewer roles for each workspace. All data is encrypted at rest with AES-256 and in transit with TLS 1.2 or higher. Northwind Analytics supports SAML single sign-on on the Pro and Enterprise plans.",
+    "id": "security_sso-overview",
+    "title": "Security and single sign-on overview",
+    "topic": "security_sso"
+  },
+  {
+    "body": "SAML single sign-on is available on the Pro and Enterprise plans. To set it up, go to Settings, then Security, then Single sign-on, and paste your identity provider metadata URL. We support Okta, Azure AD, Google Workspace, and any SAML 2.0 identity provider.",
+    "id": "security_sso-saml",
+    "title": "Setting up SAML single sign-on",
+    "topic": "security_sso"
+  },
+  {
+    "body": "SCIM provisioning is available on the Enterprise plan only. SCIM syncs users and groups automatically from your identity provider, so leavers lose access immediately. Enable SCIM from Settings, then Security, then User provisioning, using the SCIM base URL and token shown there.",
+    "id": "security_sso-scim",
+    "title": "SCIM user provisioning",
+    "topic": "security_sso"
+  },
+  {
+    "body": "Workspace admins on Pro and Enterprise can require two-factor authentication for every member. Two-factor authentication is available on every plan, using an authenticator app or SMS. If you lose your second factor, an admin can reset it from the member settings page.",
+    "id": "security_sso-two_factor",
+    "title": "Two-factor authentication",
+    "topic": "security_sso"
+  },
+  {
+    "body": "Logs are kept for 90 days on the Pro plan and 365 days on the Enterprise plan. Audit logs record logins, plan changes, exports, and permission changes. Export audit logs as CSV from Settings, then Security, then Audit log.",
+    "id": "security_sso-audit_logs",
+    "title": "Audit logs",
+    "topic": "security_sso"
+  },
+  {
+    "body": "All traffic is encrypted in transit with TLS 1.2 or higher, and older TLS versions are rejected. Encryption keys are managed by our cloud provider and rotated automatically every year. All customer data is encrypted at rest with AES-256.",
+    "id": "security_sso-encryption",
+    "title": "Encryption at rest and in transit",
+    "topic": "security_sso"
+  },
+  {
+    "body": "GDPR deletion requests remove your exported files as well as the underlying account data within 30 days. Bulk export through the API is available on Growth and above and returns JSON or Parquet. Exported data is retained in your download history for 90 days. CSV exports include up to 100,000 rows per file and are available on every plan. You can export data as CSV from any report, as a scheduled email report, or in bulk through the export API. Scheduled reports can be emailed daily, weekly, or monthly to any address on your workspace.",
+    "id": "exports-overview",
+    "title": "Exporting your data overview",
+    "topic": "exports"
+  },
+  {
+    "body": "Export any report as CSV from the report menu, then Export, then CSV. CSV exports are available on every plan, including Free. Each CSV file includes up to 100,000 rows; larger reports are split into multiple files.",
+    "id": "exports-csv",
+    "title": "CSV exports",
+    "topic": "exports"
+  },
+  {
+    "body": "Scheduled reports are emailed daily, weekly, or monthly to any address on your workspace. Set one up from a report, then Schedule, then pick the frequency and recipients. Scheduled reports are available on the Growth plan and above.",
+    "id": "exports-scheduled",
+    "title": "Scheduled email reports",
+    "topic": "exports"
+  },
+  {
+    "body": "A bulk export can include up to 10 million rows and the download link expires after 7 days. Bulk exports run asynchronously: start one with POST /v1/exports and poll the status endpoint until it is ready. Bulk export through the API is available on Growth and above and returns JSON or Parquet.",
+    "id": "exports-api_bulk",
+    "title": "Bulk export through the API",
+    "topic": "exports"
+  },
+  {
+    "body": "Admins can delete a single export early from Settings, then Data, then Export history. Exported files stay in your download history for 90 days. After 90 days the download link expires, but you can re-export the same report at any time.",
+    "id": "exports-retention",
+    "title": "Export retention",
+    "topic": "exports"
+  },
+  {
+    "body": "A GDPR deletion request removes your account data and all exported files within 30 days. Submit a request from Settings, then Privacy, then Request data deletion. We confirm by email once deletion is complete, and the confirmation includes a reference number.",
+    "id": "exports-gdpr",
+    "title": "GDPR deletion requests",
+    "topic": "exports"
+  },
+  {
+    "body": "Zapier connects Northwind to more than 6,000 apps with no code, using triggers and actions. The HubSpot integration syncs contacts and deals both ways every 15 minutes. The Salesforce integration syncs accounts and opportunities into Northwind nightly. The Slack integration posts a daily summary and alerts to a channel of your choice. Northwind Analytics integrates with Slack, Salesforce, Zapier, and HubSpot, and offers a custom API for anything else. Custom API integrations use the same REST API and API keys as the reporting API.",
+    "id": "integrations-overview",
+    "title": "Integrations overview",
+    "topic": "integrations"
+  },
+  {
+    "body": "Slack alerts fire when a metric moves more than 20% from its 7-day average. Connect it from Settings, then Integrations, then Slack, and pick the channel for each alert type. The Slack integration posts a daily summary and alerts to a channel of your choice.",
+    "id": "integrations-slack",
+    "title": "Slack integration",
+    "topic": "integrations"
+  },
+  {
+    "body": "The Salesforce integration syncs accounts and opportunities into Northwind nightly. Salesforce sync is available on the Growth plan and above. Mapping is automatic for standard fields, and custom fields can be mapped in the integration settings.",
+    "id": "integrations-salesforce",
+    "title": "Salesforce integration",
+    "topic": "integrations"
+  },
+  {
+    "body": "Use a Northwind trigger, such as a new high-value event, to start a Zap, or a Northwind action to push data in. Zapier connects Northwind to more than 6,000 apps with no code. Zapier is available on every plan and uses your normal API rate limit.",
+    "id": "integrations-zapier",
+    "title": "Zapier integration",
+    "topic": "integrations"
+  },
+  {
+    "body": "The HubSpot integration syncs contacts and deals both ways every 15 minutes. Duplicates are merged on email address, and the most recently updated record wins. HubSpot sync is available on the Pro plan and above.",
+    "id": "integrations-hubspot",
+    "title": "HubSpot integration",
+    "topic": "integrations"
+  },
+  {
+    "body": "The API supports JSON requests and responses, and every endpoint is documented at docs.northwind.example. API keys can be scoped read-only, which is the recommended scope for a custom integration. Custom integrations use the same REST API as the reporting API, with an API key from Settings, then API keys.",
+    "id": "integrations-custom_api",
+    "title": "Custom API integrations",
+    "topic": "integrations"
+  },
+  {
+    "body": "If you prefer, we can issue account credit instead of a refund, and credit never expires. Refund requests are handled by emailing support@northwind.example with your invoice number. Approved refunds are processed within 5 to 10 business days back to the original payment method. Chargebacks should be avoided by contacting support first, because a chargeback freezes the account while the bank investigates. Partial refunds are available when you downgrade mid-cycle: we credit the unused days to your next invoice. We offer a 30-day money-back guarantee on every paid plan, no questions asked.",
+    "id": "refunds-overview",
+    "title": "Refund policy overview",
+    "topic": "refunds"
+  },
+  {
+    "body": "To claim it, email support@northwind.example with your invoice number before day 30. The 30 days start on your first payment date, not on the day you sign up. Every paid plan comes with a 30-day money-back guarantee, no questions asked.",
+    "id": "refunds-policy_30day",
+    "title": "30-day money-back guarantee",
+    "topic": "refunds"
+  },
+  {
+    "body": "You get an email as soon as the refund is sent, with the refund amount and reference number. The money returns to the original payment method, usually your card, and your bank may take 2 extra days to show it. Approved refunds are processed within 5 to 10 business days.",
+    "id": "refunds-processing_time",
+    "title": "How long refunds take",
+    "topic": "refunds"
+  },
+  {
+    "body": "Partial refunds are available when you downgrade mid-cycle. If you cancel entirely, the remaining balance is refunded to your original payment method. We credit the unused days of the higher plan to your next invoice instead of refunding cash.",
+    "id": "refunds-partial",
+    "title": "Partial refunds",
+    "topic": "refunds"
+  },
+  {
+    "body": "If the bank rules in your favour, the refunded amount is returned to your card automatically. A chargeback takes 30 to 60 days to resolve and during that time the workspace is read-only. Please contact support before filing a chargeback, because a chargeback freezes the account while the bank investigates.",
+    "id": "refunds-chargebacks",
+    "title": "Chargebacks",
+    "topic": "refunds"
+  },
+  {
+    "body": "Credit is applied automatically to your next invoice before any card is charged. You can check your credit balance under Settings, then Billing, then Credit balance. We can issue account credit instead of a cash refund, and credit never expires.",
+    "id": "refunds-credits",
+    "title": "Account credit instead of a refund",
+    "topic": "refunds"
+  },
+  {
+    "body": "Getting started takes about 15 minutes: create a workspace, import your data, invite your team, and pick a template. You can import data from a CSV file or migrate from Google Analytics, Mixpanel, or Amplitude. Report templates cover the most common setups, including SaaS metrics, e-commerce, and product analytics. Invite teammates from Settings, then Members, and they get an email to join the workspace. A migration from a competitor usually takes under an hour, and our team can help with large imports. The onboarding checklist in the app tracks your progress and marks each step done as you finish it.",
+    "id": "onboarding-overview",
+    "title": "Getting started overview",
+    "topic": "onboarding"
+  },
+  {
+    "body": "Import data from a CSV file up to 500 MB from Settings, then Data, then Import. Map each column to a Northwind field, preview the first 10 rows, and then start the import. Imports usually finish within 10 minutes and you get an email when the data is ready.",
+    "id": "onboarding-import_csv",
+    "title": "Importing data from CSV",
+    "topic": "onboarding"
+  },
+  {
+    "body": "Invites expire after 7 days, and you can resend an expired invite from the same page. Invite teammates from Settings, then Members, by entering their email addresses. Each invitee gets an email with a link to join the workspace and pick their own password.",
+    "id": "onboarding-invite_team",
+    "title": "Inviting your team",
+    "topic": "onboarding"
+  },
+  {
+    "body": "Templates can be edited like any other report, so use one as a starting point and change it freely. Pick a template when you create a report, and it comes pre-built with the usual charts and filters. Report templates cover SaaS metrics, e-commerce, and product analytics.",
+    "id": "onboarding-templates",
+    "title": "Report templates",
+    "topic": "onboarding"
+  },
+  {
+    "body": "A migration usually takes under an hour, and historical data is imported for up to 12 months back. For large imports over 10 million events, contact support and our team will run the migration for you. You can migrate from Google Analytics, Mixpanel, or Amplitude using the built-in migration tool.",
+    "id": "onboarding-migration",
+    "title": "Migrating from another tool",
+    "topic": "onboarding"
+  },
+  {
+    "body": "It marks each step done as you finish it: create a workspace, import data, invite your team, and build your first report. You can hide the checklist at any time from the help menu, and it will not come back. The onboarding checklist in the app tracks your progress through setup.",
+    "id": "onboarding-checklist",
+    "title": "Onboarding checklist",
+    "topic": "onboarding"
+  },
+  {
+    "body": "You can have up to 10 webhook endpoints per workspace on Growth and above. Webhooks send a POST request to your endpoint when an event happens, such as a new subscription or a failed payment. Deliveries are retried 3 times with exponential backoff if your endpoint returns an error. Every webhook request is signed with HMAC-SHA256 using a signing secret, so you can verify it really came from us. Available events include subscription.created, subscription.cancelled, payment.failed, and report.ready. Each delivery includes an event id, a timestamp, and a JSON payload describing the event.",
+    "id": "webhooks-overview",
+    "title": "Webhooks overview",
+    "topic": "webhooks"
+  },
+  {
+    "body": "Available webhook events include subscription.created, subscription.cancelled, payment.failed, and report.ready. New event types are announced in the changelog before they are added. Subscribe to events when you create the endpoint, and you can change the selection later.",
+    "id": "webhooks-events",
+    "title": "Webhook event types",
+    "topic": "webhooks"
+  },
+  {
+    "body": "Failed webhook deliveries are retried 3 times with exponential backoff. The first retry happens after 1 minute, the second after 5 minutes, and the third after 30 minutes. If all 3 retries fail, the delivery is marked as failed and shown in the delivery log.",
+    "id": "webhooks-retries",
+    "title": "Webhook delivery retries",
+    "topic": "webhooks"
+  },
+  {
+    "body": "Every webhook request is signed with HMAC-SHA256 using your endpoint signing secret. The signature is in the X-Northwind-Signature header, computed over the raw request body. Compare it with a signature you compute yourself, using a constant-time comparison, and reject the request if they differ.",
+    "id": "webhooks-signatures",
+    "title": "Verifying webhook signatures",
+    "topic": "webhooks"
+  },
+  {
+    "body": "Your endpoint must return HTTP 200 within 5 seconds, or the delivery counts as failed. Create an endpoint from Settings, then Webhooks, then Add endpoint, and paste your HTTPS URL. You can have up to 10 webhook endpoints per workspace on Growth and above.",
+    "id": "webhooks-endpoints",
+    "title": "Setting up a webhook endpoint",
+    "topic": "webhooks"
+  },
+  {
+    "body": "The event object for subscription.created includes the customer id, the plan, and the amount in cents. Each webhook delivery is a JSON payload with an event id, a timestamp, and an event object. Payloads are always sent with Content-Type application/json.",
+    "id": "webhooks-payloads",
+    "title": "Webhook payload format",
+    "topic": "webhooks"
+  },
+  {
+    "body": "A seat is one person with access to your workspace, and each plan includes a number of seats: Starter includes 3 seats, Growth includes 10 seats, and Pro includes 25 seats. Extra seats cost $15 per seat per month on any plan, and are added to your next invoice. Guest users are free and can view a single shared report without taking a seat. Roles are admin, editor, and viewer: admins manage billing and members, editors build reports, and viewers only read them. Enterprise plans include unlimited seats. Removing a seat takes effect immediately, and the unused days are credited to your next invoice.",
+    "id": "teams_seats-overview",
+    "title": "Teams and seats overview",
+    "topic": "teams_seats"
+  },
+  {
+    "body": "Seats added mid-month are prorated, so you pay only for the remaining days. Add a seat from Settings, then Members, then Add seat, and it is billed on your next invoice. Extra seats cost $15 per seat per month on any plan.",
+    "id": "teams_seats-add_seat",
+    "title": "Adding extra seats",
+    "topic": "teams_seats"
+  },
+  {
+    "body": "Editors build and edit reports and dashboards, while viewers can only read them. There are three roles: admin, editor, and viewer. Admins manage billing, members, and workspace settings, and can change other members roles.",
+    "id": "teams_seats-roles",
+    "title": "Roles and permissions",
+    "topic": "teams_seats"
+  },
+  {
+    "body": "Guests cannot see other reports, edit anything, or invite other people. Guest users are free and can view a single shared report without taking a paid seat. Invite a guest by sharing a report link with view-only access, and they do not need a Northwind account.",
+    "id": "teams_seats-guests",
+    "title": "Guest users",
+    "topic": "teams_seats"
+  },
+  {
+    "body": "Starter includes 3 seats, Growth includes 10 seats, and Pro includes 25 seats. Enterprise plans include unlimited seats. If you reach your seat limit, add extra seats at $15 per seat per month or upgrade your plan.",
+    "id": "teams_seats-seat_limits",
+    "title": "Seat limits per plan",
+    "topic": "teams_seats"
+  },
+  {
+    "body": "The unused days of a removed seat are credited to your next invoice. Removing a seat takes effect immediately and the person loses access at once. Remove a seat from Settings, then Members, then the member menu, then Remove.",
+    "id": "teams_seats-remove_seat",
+    "title": "Removing a seat",
+    "topic": "teams_seats"
+  }
+]

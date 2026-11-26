@@ -1,0 +1,2638 @@
+[
+  {
+    "bm25": [
+      "teams_seats-guests",
+      "teams_seats-overview",
+      "webhooks-events",
+      "teams_seats-add_seat",
+      "pricing-overview",
+      "refunds-processing_time",
+      "api_limits-overview",
+      "webhooks-signatures",
+      "pricing-starter",
+      "pricing-growth"
+    ],
+    "bm25+rerank": [
+      "teams_seats-overview",
+      "pricing-overview",
+      "teams_seats-add_seat",
+      "api_limits-overview",
+      "pricing-growth",
+      "pricing-starter",
+      "teams_seats-guests",
+      "refunds-processing_time",
+      "webhooks-events",
+      "webhooks-signatures"
+    ],
+    "gold": [
+      "pricing-overview"
+    ],
+    "id": "q01",
+    "question": "What are the pricing plans and how much do they cost?",
+    "rrf": [
+      "teams_seats-guests",
+      "teams_seats-add_seat",
+      "teams_seats-overview",
+      "pricing-overview",
+      "webhooks-events",
+      "refunds-processing_time",
+      "api_limits-overview",
+      "billing-proration",
+      "pricing-growth",
+      "pricing-starter"
+    ],
+    "rrf+rerank": [
+      "teams_seats-overview",
+      "pricing-overview",
+      "teams_seats-add_seat",
+      "billing-proration",
+      "api_limits-overview",
+      "pricing-growth",
+      "pricing-starter",
+      "teams_seats-guests",
+      "refunds-processing_time",
+      "webhooks-events"
+    ],
+    "vector": [
+      "billing-proration",
+      "teams_seats-add_seat",
+      "teams_seats-guests",
+      "teams_seats-overview",
+      "pricing-overview",
+      "billing-invoices",
+      "pricing-growth",
+      "pricing-starter",
+      "api_limits-overview",
+      "refunds-processing_time"
+    ]
+  },
+  {
+    "bm25": [
+      "pricing-growth",
+      "teams_seats-add_seat",
+      "pricing-overview",
+      "pricing-pro",
+      "teams_seats-seat_limits",
+      "teams_seats-overview",
+      "api_limits-overview",
+      "pricing-starter",
+      "api_limits-growth",
+      "api_limits-starter"
+    ],
+    "bm25+rerank": [
+      "pricing-growth",
+      "teams_seats-overview",
+      "pricing-pro",
+      "teams_seats-seat_limits",
+      "api_limits-growth",
+      "pricing-overview",
+      "teams_seats-add_seat",
+      "api_limits-starter",
+      "api_limits-overview",
+      "pricing-starter"
+    ],
+    "gold": [
+      "pricing-growth"
+    ],
+    "id": "q02",
+    "question": "How much does the Growth plan cost per month?",
+    "rrf": [
+      "pricing-growth",
+      "teams_seats-add_seat",
+      "pricing-pro",
+      "pricing-overview",
+      "pricing-starter",
+      "teams_seats-overview",
+      "teams_seats-seat_limits",
+      "api_limits-overview",
+      "pricing-enterprise",
+      "api_limits-growth"
+    ],
+    "rrf+rerank": [
+      "pricing-growth",
+      "teams_seats-overview",
+      "pricing-pro",
+      "teams_seats-seat_limits",
+      "api_limits-growth",
+      "pricing-overview",
+      "teams_seats-add_seat",
+      "api_limits-overview",
+      "pricing-starter",
+      "pricing-enterprise"
+    ],
+    "vector": [
+      "pricing-growth",
+      "teams_seats-add_seat",
+      "pricing-pro",
+      "pricing-starter",
+      "billing-proration",
+      "teams_seats-overview",
+      "pricing-overview",
+      "api_limits-overview",
+      "pricing-enterprise",
+      "teams_seats-seat_limits"
+    ]
+  },
+  {
+    "bm25": [
+      "pricing-pro",
+      "api_limits-pro",
+      "pricing-enterprise",
+      "billing-proration",
+      "pricing-starter",
+      "pricing-growth",
+      "pricing-overview",
+      "api_limits-free",
+      "refunds-partial",
+      "exports-scheduled"
+    ],
+    "bm25+rerank": [
+      "pricing-pro",
+      "pricing-enterprise",
+      "api_limits-pro",
+      "pricing-overview",
+      "billing-proration",
+      "pricing-starter",
+      "pricing-growth",
+      "refunds-partial",
+      "exports-scheduled",
+      "api_limits-free"
+    ],
+    "gold": [
+      "pricing-pro"
+    ],
+    "id": "q03",
+    "question": "What is the monthly price of the Pro plan?",
+    "rrf": [
+      "pricing-pro",
+      "billing-proration",
+      "pricing-enterprise",
+      "api_limits-pro",
+      "pricing-growth",
+      "pricing-starter",
+      "pricing-overview",
+      "exports-scheduled",
+      "teams_seats-overview",
+      "api_limits-free"
+    ],
+    "rrf+rerank": [
+      "pricing-pro",
+      "pricing-enterprise",
+      "api_limits-pro",
+      "pricing-overview",
+      "teams_seats-overview",
+      "billing-proration",
+      "pricing-starter",
+      "pricing-growth",
+      "exports-scheduled",
+      "api_limits-free"
+    ],
+    "vector": [
+      "billing-proration",
+      "pricing-pro",
+      "pricing-enterprise",
+      "pricing-growth",
+      "pricing-starter",
+      "api_limits-pro",
+      "billing-invoices",
+      "teams_seats-overview",
+      "pricing-overview",
+      "teams_seats-add_seat"
+    ]
+  },
+  {
+    "bm25": [
+      "pricing-starter",
+      "integrations-custom_api",
+      "pricing-overview",
+      "api_limits-growth",
+      "api_limits-free",
+      "api_limits-pro",
+      "pricing-enterprise",
+      "pricing-growth",
+      "integrations-salesforce",
+      "pricing-pro"
+    ],
+    "bm25+rerank": [
+      "pricing-starter",
+      "pricing-overview",
+      "pricing-growth",
+      "api_limits-growth",
+      "pricing-enterprise",
+      "pricing-pro",
+      "api_limits-free",
+      "api_limits-pro",
+      "integrations-salesforce",
+      "integrations-custom_api"
+    ],
+    "gold": [
+      "pricing-overview",
+      "pricing-starter"
+    ],
+    "id": "q04",
+    "question": "Which plan is the cheapest?",
+    "rrf": [
+      "integrations-custom_api",
+      "pricing-starter",
+      "pricing-overview",
+      "api_limits-free",
+      "api_limits-growth",
+      "api_limits-pro",
+      "pricing-enterprise",
+      "api_limits-overview",
+      "pricing-growth",
+      "pricing-pro"
+    ],
+    "rrf+rerank": [
+      "pricing-starter",
+      "pricing-overview",
+      "pricing-growth",
+      "api_limits-growth",
+      "pricing-enterprise",
+      "pricing-pro",
+      "api_limits-free",
+      "api_limits-pro",
+      "api_limits-overview",
+      "integrations-custom_api"
+    ],
+    "vector": [
+      "integrations-custom_api",
+      "pricing-starter",
+      "pricing-overview",
+      "api_limits-free",
+      "api_limits-overview",
+      "api_limits-growth",
+      "api_limits-pro",
+      "pricing-enterprise",
+      "pricing-growth",
+      "security_sso-audit_logs"
+    ]
+  },
+  {
+    "bm25": [
+      "api_limits-overview",
+      "api_limits-free",
+      "api_limits-burst",
+      "integrations-zapier",
+      "api_limits-starter",
+      "integrations-custom_api",
+      "api_limits-growth",
+      "integrations-overview",
+      "api_limits-pro",
+      "teams_seats-seat_limits"
+    ],
+    "bm25+rerank": [
+      "api_limits-overview",
+      "api_limits-free",
+      "integrations-zapier",
+      "api_limits-burst",
+      "api_limits-growth",
+      "integrations-custom_api",
+      "api_limits-starter",
+      "api_limits-pro",
+      "integrations-overview",
+      "teams_seats-seat_limits"
+    ],
+    "gold": [
+      "api_limits-overview"
+    ],
+    "id": "q05",
+    "question": "What are the API rate limits?",
+    "rrf": [
+      "api_limits-overview",
+      "api_limits-free",
+      "api_limits-burst",
+      "integrations-zapier",
+      "api_limits-starter",
+      "api_limits-growth",
+      "integrations-custom_api",
+      "teams_seats-seat_limits",
+      "integrations-overview",
+      "api_limits-pro"
+    ],
+    "rrf+rerank": [
+      "api_limits-overview",
+      "api_limits-free",
+      "integrations-zapier",
+      "api_limits-burst",
+      "api_limits-growth",
+      "integrations-custom_api",
+      "api_limits-starter",
+      "api_limits-pro",
+      "integrations-overview",
+      "teams_seats-seat_limits"
+    ],
+    "vector": [
+      "api_limits-overview",
+      "api_limits-free",
+      "integrations-zapier",
+      "api_limits-burst",
+      "teams_seats-seat_limits",
+      "api_limits-growth",
+      "api_limits-starter",
+      "integrations-custom_api",
+      "api_limits-pro",
+      "integrations-overview"
+    ]
+  },
+  {
+    "bm25": [
+      "api_limits-overview",
+      "api_limits-starter",
+      "api_limits-growth",
+      "api_limits-pro",
+      "api_limits-free",
+      "pricing-overview",
+      "pricing-growth",
+      "exports-overview",
+      "api_limits-burst",
+      "integrations-custom_api"
+    ],
+    "bm25+rerank": [
+      "api_limits-overview",
+      "api_limits-growth",
+      "api_limits-starter",
+      "pricing-growth",
+      "exports-overview",
+      "api_limits-pro",
+      "pricing-overview",
+      "api_limits-free",
+      "api_limits-burst",
+      "integrations-custom_api"
+    ],
+    "gold": [
+      "api_limits-growth"
+    ],
+    "id": "q06",
+    "question": "How many API requests per day does the Growth plan allow?",
+    "rrf": [
+      "api_limits-overview",
+      "api_limits-starter",
+      "api_limits-pro",
+      "api_limits-growth",
+      "api_limits-free",
+      "pricing-growth",
+      "integrations-custom_api",
+      "pricing-overview",
+      "exports-overview",
+      "api_limits-burst"
+    ],
+    "rrf+rerank": [
+      "api_limits-overview",
+      "api_limits-growth",
+      "api_limits-starter",
+      "pricing-growth",
+      "exports-overview",
+      "api_limits-pro",
+      "pricing-overview",
+      "api_limits-free",
+      "api_limits-burst",
+      "integrations-custom_api"
+    ],
+    "vector": [
+      "api_limits-overview",
+      "api_limits-pro",
+      "api_limits-starter",
+      "api_limits-growth",
+      "api_limits-free",
+      "integrations-custom_api",
+      "exports-gdpr",
+      "pricing-growth",
+      "refunds-processing_time",
+      "exports-overview"
+    ]
+  },
+  {
+    "bm25": [
+      "api_limits-burst",
+      "api_limits-overview",
+      "api_limits-free",
+      "api_limits-pro",
+      "api_limits-growth",
+      "api_limits-starter",
+      "integrations-zapier",
+      "webhooks-retries",
+      "webhooks-overview",
+      "integrations-custom_api"
+    ],
+    "bm25+rerank": [
+      "api_limits-burst",
+      "api_limits-overview",
+      "api_limits-free",
+      "api_limits-pro",
+      "api_limits-growth",
+      "api_limits-starter",
+      "integrations-zapier",
+      "integrations-custom_api",
+      "webhooks-retries",
+      "webhooks-overview"
+    ],
+    "gold": [
+      "api_limits-burst"
+    ],
+    "id": "q07",
+    "question": "What happens when I exceed the API limit?",
+    "rrf": [
+      "api_limits-burst",
+      "api_limits-overview",
+      "api_limits-free",
+      "api_limits-pro",
+      "api_limits-growth",
+      "api_limits-starter",
+      "webhooks-retries",
+      "integrations-zapier",
+      "webhooks-overview",
+      "integrations-custom_api"
+    ],
+    "rrf+rerank": [
+      "api_limits-burst",
+      "api_limits-overview",
+      "api_limits-free",
+      "api_limits-pro",
+      "api_limits-growth",
+      "api_limits-starter",
+      "integrations-zapier",
+      "integrations-custom_api",
+      "webhooks-retries",
+      "webhooks-overview"
+    ],
+    "vector": [
+      "api_limits-burst",
+      "api_limits-overview",
+      "api_limits-free",
+      "api_limits-pro",
+      "api_limits-growth",
+      "api_limits-starter",
+      "webhooks-retries",
+      "webhooks-overview",
+      "integrations-custom_api",
+      "integrations-zapier"
+    ]
+  },
+  {
+    "bm25": [
+      "api_limits-pro",
+      "api_limits-free",
+      "api_limits-overview",
+      "integrations-custom_api",
+      "api_limits-growth",
+      "api_limits-starter",
+      "api_limits-burst",
+      "integrations-zapier",
+      "pricing-overview",
+      "teams_seats-seat_limits"
+    ],
+    "bm25+rerank": [
+      "api_limits-pro",
+      "api_limits-free",
+      "api_limits-overview",
+      "pricing-overview",
+      "api_limits-growth",
+      "api_limits-starter",
+      "integrations-zapier",
+      "api_limits-burst",
+      "integrations-custom_api",
+      "teams_seats-seat_limits"
+    ],
+    "gold": [
+      "api_limits-overview",
+      "api_limits-pro"
+    ],
+    "id": "q08",
+    "question": "Which plan has the highest API limit?",
+    "rrf": [
+      "api_limits-pro",
+      "api_limits-free",
+      "api_limits-overview",
+      "integrations-custom_api",
+      "api_limits-growth",
+      "api_limits-starter",
+      "pricing-overview",
+      "api_limits-burst",
+      "integrations-zapier",
+      "teams_seats-seat_limits"
+    ],
+    "rrf+rerank": [
+      "api_limits-pro",
+      "api_limits-free",
+      "api_limits-overview",
+      "pricing-overview",
+      "api_limits-growth",
+      "api_limits-starter",
+      "integrations-zapier",
+      "api_limits-burst",
+      "integrations-custom_api",
+      "teams_seats-seat_limits"
+    ],
+    "vector": [
+      "api_limits-pro",
+      "api_limits-free",
+      "integrations-custom_api",
+      "api_limits-overview",
+      "api_limits-growth",
+      "pricing-overview",
+      "api_limits-starter",
+      "api_limits-burst",
+      "pricing-enterprise",
+      "integrations-zapier"
+    ]
+  },
+  {
+    "bm25": [
+      "refunds-processing_time",
+      "billing-overview",
+      "pricing-annual",
+      "billing-invoices",
+      "billing-taxes",
+      "teams_seats-roles",
+      "billing-payment_methods",
+      "api_limits-overview",
+      "refunds-credits",
+      "teams_seats-overview"
+    ],
+    "bm25+rerank": [
+      "billing-overview",
+      "pricing-annual",
+      "billing-invoices",
+      "billing-taxes",
+      "billing-payment_methods",
+      "refunds-credits",
+      "teams_seats-overview",
+      "teams_seats-roles",
+      "refunds-processing_time",
+      "api_limits-overview"
+    ],
+    "gold": [
+      "billing-overview"
+    ],
+    "id": "q09",
+    "question": "How does billing work?",
+    "rrf": [
+      "refunds-processing_time",
+      "billing-invoices",
+      "billing-overview",
+      "pricing-annual",
+      "billing-taxes",
+      "api_limits-overview",
+      "billing-payment_methods",
+      "teams_seats-roles",
+      "refunds-credits",
+      "teams_seats-overview"
+    ],
+    "rrf+rerank": [
+      "billing-overview",
+      "pricing-annual",
+      "billing-invoices",
+      "billing-taxes",
+      "billing-payment_methods",
+      "refunds-credits",
+      "teams_seats-overview",
+      "teams_seats-roles",
+      "refunds-processing_time",
+      "api_limits-overview"
+    ],
+    "vector": [
+      "billing-invoices",
+      "refunds-processing_time",
+      "billing-overview",
+      "api_limits-overview",
+      "billing-taxes",
+      "pricing-annual",
+      "billing-payment_methods",
+      "refunds-credits",
+      "teams_seats-overview",
+      "teams_seats-roles"
+    ]
+  },
+  {
+    "bm25": [
+      "billing-failed_payments",
+      "webhooks-overview",
+      "webhooks-retries",
+      "refunds-partial",
+      "billing-payment_methods",
+      "refunds-overview",
+      "refunds-policy_30day",
+      "refunds-processing_time",
+      "api_limits-starter",
+      "teams_seats-seat_limits"
+    ],
+    "bm25+rerank": [
+      "billing-failed_payments",
+      "webhooks-overview",
+      "billing-payment_methods",
+      "webhooks-retries",
+      "refunds-partial",
+      "refunds-policy_30day",
+      "refunds-overview",
+      "refunds-processing_time",
+      "teams_seats-seat_limits",
+      "api_limits-starter"
+    ],
+    "gold": [
+      "billing-failed_payments"
+    ],
+    "id": "q10",
+    "question": "What happens if my payment fails?",
+    "rrf": [
+      "billing-failed_payments",
+      "webhooks-overview",
+      "billing-payment_methods",
+      "webhooks-retries",
+      "refunds-partial",
+      "refunds-overview",
+      "refunds-policy_30day",
+      "refunds-processing_time",
+      "teams_seats-seat_limits",
+      "api_limits-starter"
+    ],
+    "rrf+rerank": [
+      "billing-failed_payments",
+      "webhooks-overview",
+      "billing-payment_methods",
+      "webhooks-retries",
+      "refunds-partial",
+      "refunds-policy_30day",
+      "refunds-overview",
+      "refunds-processing_time",
+      "teams_seats-seat_limits",
+      "api_limits-starter"
+    ],
+    "vector": [
+      "billing-failed_payments",
+      "billing-payment_methods",
+      "webhooks-overview",
+      "webhooks-retries",
+      "refunds-partial",
+      "refunds-policy_30day",
+      "refunds-overview",
+      "teams_seats-add_seat",
+      "refunds-processing_time",
+      "teams_seats-seat_limits"
+    ]
+  },
+  {
+    "bm25": [
+      "billing-payment_methods",
+      "refunds-credits",
+      "billing-overview",
+      "refunds-overview",
+      "refunds-partial",
+      "pricing-annual",
+      "billing-invoices",
+      "teams_seats-add_seat",
+      "pricing-overview",
+      "teams_seats-remove_seat"
+    ],
+    "bm25+rerank": [
+      "billing-payment_methods",
+      "billing-overview",
+      "refunds-credits",
+      "refunds-partial",
+      "refunds-overview",
+      "pricing-overview",
+      "teams_seats-add_seat",
+      "pricing-annual",
+      "billing-invoices",
+      "teams_seats-remove_seat"
+    ],
+    "gold": [
+      "billing-payment_methods"
+    ],
+    "id": "q11",
+    "question": "Can I pay by invoice instead of card?",
+    "rrf": [
+      "billing-payment_methods",
+      "billing-overview",
+      "refunds-credits",
+      "refunds-overview",
+      "pricing-annual",
+      "refunds-partial",
+      "billing-invoices",
+      "teams_seats-add_seat",
+      "pricing-overview",
+      "teams_seats-guests"
+    ],
+    "rrf+rerank": [
+      "billing-payment_methods",
+      "billing-overview",
+      "refunds-credits",
+      "refunds-partial",
+      "refunds-overview",
+      "pricing-overview",
+      "teams_seats-add_seat",
+      "pricing-annual",
+      "billing-invoices",
+      "teams_seats-guests"
+    ],
+    "vector": [
+      "billing-payment_methods",
+      "billing-overview",
+      "refunds-credits",
+      "refunds-overview",
+      "pricing-annual",
+      "refunds-partial",
+      "teams_seats-add_seat",
+      "billing-invoices",
+      "pricing-overview",
+      "refunds-policy_30day"
+    ]
+  },
+  {
+    "bm25": [
+      "security_sso-audit_logs",
+      "billing-overview",
+      "teams_seats-add_seat",
+      "refunds-processing_time",
+      "billing-proration",
+      "api_limits-overview",
+      "pricing-overview",
+      "exports-csv",
+      "exports-scheduled",
+      "teams_seats-overview"
+    ],
+    "bm25+rerank": [
+      "billing-overview",
+      "security_sso-audit_logs",
+      "pricing-overview",
+      "teams_seats-add_seat",
+      "billing-proration",
+      "api_limits-overview",
+      "exports-scheduled",
+      "exports-csv",
+      "teams_seats-overview",
+      "refunds-processing_time"
+    ],
+    "gold": [
+      "billing-proration"
+    ],
+    "id": "q12",
+    "question": "How are plan changes prorated?",
+    "rrf": [
+      "security_sso-audit_logs",
+      "billing-overview",
+      "billing-proration",
+      "teams_seats-add_seat",
+      "refunds-processing_time",
+      "pricing-overview",
+      "api_limits-overview",
+      "api_limits-starter",
+      "refunds-partial",
+      "exports-csv"
+    ],
+    "rrf+rerank": [
+      "billing-overview",
+      "security_sso-audit_logs",
+      "pricing-overview",
+      "teams_seats-add_seat",
+      "billing-proration",
+      "api_limits-starter",
+      "api_limits-overview",
+      "refunds-partial",
+      "exports-csv",
+      "refunds-processing_time"
+    ],
+    "vector": [
+      "billing-proration",
+      "security_sso-audit_logs",
+      "billing-overview",
+      "pricing-overview",
+      "refunds-processing_time",
+      "teams_seats-add_seat",
+      "api_limits-overview",
+      "api_limits-starter",
+      "teams_seats-seat_limits",
+      "refunds-partial"
+    ]
+  },
+  {
+    "bm25": [
+      "pricing-pro",
+      "pricing-enterprise",
+      "security_sso-scim",
+      "security_sso-saml",
+      "security_sso-overview",
+      "security_sso-audit_logs",
+      "pricing-growth",
+      "webhooks-events",
+      "exports-csv",
+      "exports-scheduled"
+    ],
+    "bm25+rerank": [
+      "pricing-enterprise",
+      "pricing-pro",
+      "security_sso-scim",
+      "security_sso-saml",
+      "security_sso-overview",
+      "exports-scheduled",
+      "exports-csv",
+      "pricing-growth",
+      "security_sso-audit_logs",
+      "webhooks-events"
+    ],
+    "gold": [
+      "security_sso-overview"
+    ],
+    "id": "q13",
+    "question": "What security features are available?",
+    "rrf": [
+      "pricing-enterprise",
+      "pricing-pro",
+      "security_sso-scim",
+      "security_sso-overview",
+      "pricing-growth",
+      "security_sso-saml",
+      "security_sso-audit_logs",
+      "webhooks-events",
+      "exports-csv",
+      "exports-scheduled"
+    ],
+    "rrf+rerank": [
+      "pricing-enterprise",
+      "pricing-pro",
+      "security_sso-scim",
+      "security_sso-saml",
+      "security_sso-overview",
+      "exports-scheduled",
+      "exports-csv",
+      "pricing-growth",
+      "security_sso-audit_logs",
+      "webhooks-events"
+    ],
+    "vector": [
+      "pricing-enterprise",
+      "pricing-pro",
+      "security_sso-encryption",
+      "pricing-growth",
+      "security_sso-overview",
+      "security_sso-audit_logs",
+      "security_sso-scim",
+      "security_sso-saml",
+      "exports-scheduled",
+      "exports-csv"
+    ]
+  },
+  {
+    "bm25": [
+      "security_sso-saml",
+      "security_sso-overview",
+      "teams_seats-guests",
+      "exports-scheduled",
+      "refunds-processing_time",
+      "exports-retention",
+      "webhooks-endpoints",
+      "api_limits-overview",
+      "exports-csv",
+      "refunds-policy_30day"
+    ],
+    "bm25+rerank": [
+      "security_sso-saml",
+      "security_sso-overview",
+      "exports-scheduled",
+      "teams_seats-guests",
+      "webhooks-endpoints",
+      "exports-retention",
+      "exports-csv",
+      "refunds-policy_30day",
+      "refunds-processing_time",
+      "api_limits-overview"
+    ],
+    "gold": [
+      "security_sso-saml"
+    ],
+    "id": "q14",
+    "question": "How do I set up SAML single sign-on?",
+    "rrf": [
+      "security_sso-saml",
+      "security_sso-overview",
+      "teams_seats-guests",
+      "exports-scheduled",
+      "refunds-processing_time",
+      "exports-retention",
+      "api_limits-overview",
+      "webhooks-endpoints",
+      "exports-csv",
+      "refunds-policy_30day"
+    ],
+    "rrf+rerank": [
+      "security_sso-saml",
+      "security_sso-overview",
+      "exports-scheduled",
+      "teams_seats-guests",
+      "webhooks-endpoints",
+      "exports-retention",
+      "exports-csv",
+      "refunds-policy_30day",
+      "refunds-processing_time",
+      "api_limits-overview"
+    ],
+    "vector": [
+      "security_sso-saml",
+      "security_sso-overview",
+      "teams_seats-guests",
+      "exports-scheduled",
+      "refunds-processing_time",
+      "api_limits-overview",
+      "exports-retention",
+      "webhooks-endpoints",
+      "teams_seats-overview",
+      "exports-csv"
+    ]
+  },
+  {
+    "bm25": [
+      "security_sso-audit_logs",
+      "refunds-processing_time",
+      "security_sso-overview",
+      "pricing-pro",
+      "api_limits-overview",
+      "billing-overview",
+      "webhooks-events",
+      "exports-csv",
+      "exports-scheduled",
+      "teams_seats-overview"
+    ],
+    "bm25+rerank": [
+      "security_sso-audit_logs",
+      "security_sso-overview",
+      "pricing-pro",
+      "refunds-processing_time",
+      "api_limits-overview",
+      "billing-overview",
+      "exports-scheduled",
+      "exports-csv",
+      "teams_seats-overview",
+      "webhooks-events"
+    ],
+    "gold": [
+      "security_sso-audit_logs"
+    ],
+    "id": "q15",
+    "question": "How long are audit logs kept?",
+    "rrf": [
+      "security_sso-audit_logs",
+      "refunds-processing_time",
+      "security_sso-overview",
+      "pricing-pro",
+      "api_limits-overview",
+      "billing-overview",
+      "exports-scheduled",
+      "exports-csv",
+      "webhooks-events",
+      "teams_seats-overview"
+    ],
+    "rrf+rerank": [
+      "security_sso-audit_logs",
+      "security_sso-overview",
+      "pricing-pro",
+      "refunds-processing_time",
+      "api_limits-overview",
+      "billing-overview",
+      "exports-scheduled",
+      "exports-csv",
+      "teams_seats-overview",
+      "webhooks-events"
+    ],
+    "vector": [
+      "security_sso-audit_logs",
+      "refunds-processing_time",
+      "security_sso-overview",
+      "pricing-pro",
+      "api_limits-overview",
+      "billing-overview",
+      "exports-scheduled",
+      "exports-csv",
+      "billing-invoices",
+      "teams_seats-overview"
+    ]
+  },
+  {
+    "bm25": [
+      "security_sso-encryption",
+      "security_sso-overview",
+      "integrations-custom_api",
+      "onboarding-import_csv",
+      "exports-retention",
+      "onboarding-checklist",
+      "exports-overview",
+      "pricing-overview",
+      "exports-gdpr",
+      "api_limits-overview"
+    ],
+    "bm25+rerank": [
+      "security_sso-encryption",
+      "security_sso-overview",
+      "onboarding-import_csv",
+      "exports-overview",
+      "integrations-custom_api",
+      "exports-retention",
+      "exports-gdpr",
+      "onboarding-checklist",
+      "pricing-overview",
+      "api_limits-overview"
+    ],
+    "gold": [
+      "security_sso-encryption"
+    ],
+    "id": "q16",
+    "question": "Is data encrypted at rest?",
+    "rrf": [
+      "security_sso-encryption",
+      "security_sso-overview",
+      "integrations-custom_api",
+      "onboarding-import_csv",
+      "exports-retention",
+      "exports-overview",
+      "onboarding-checklist",
+      "exports-gdpr",
+      "pricing-overview",
+      "api_limits-overview"
+    ],
+    "rrf+rerank": [
+      "security_sso-encryption",
+      "security_sso-overview",
+      "onboarding-import_csv",
+      "exports-overview",
+      "integrations-custom_api",
+      "exports-retention",
+      "exports-gdpr",
+      "onboarding-checklist",
+      "pricing-overview",
+      "api_limits-overview"
+    ],
+    "vector": [
+      "security_sso-encryption",
+      "security_sso-overview",
+      "integrations-custom_api",
+      "onboarding-import_csv",
+      "exports-overview",
+      "exports-retention",
+      "exports-gdpr",
+      "onboarding-checklist",
+      "pricing-overview",
+      "integrations-overview"
+    ]
+  },
+  {
+    "bm25": [
+      "exports-retention",
+      "exports-overview",
+      "exports-api_bulk",
+      "security_sso-overview",
+      "exports-csv",
+      "refunds-processing_time",
+      "onboarding-import_csv",
+      "onboarding-overview",
+      "exports-gdpr",
+      "onboarding-checklist"
+    ],
+    "bm25+rerank": [
+      "exports-retention",
+      "exports-overview",
+      "security_sso-overview",
+      "exports-api_bulk",
+      "onboarding-import_csv",
+      "exports-csv",
+      "exports-gdpr",
+      "onboarding-overview",
+      "onboarding-checklist",
+      "refunds-processing_time"
+    ],
+    "gold": [
+      "exports-overview"
+    ],
+    "id": "q17",
+    "question": "How can I export my data?",
+    "rrf": [
+      "exports-retention",
+      "exports-overview",
+      "exports-api_bulk",
+      "exports-csv",
+      "security_sso-overview",
+      "refunds-processing_time",
+      "onboarding-import_csv",
+      "api_limits-overview",
+      "exports-gdpr",
+      "onboarding-overview"
+    ],
+    "rrf+rerank": [
+      "exports-retention",
+      "exports-overview",
+      "security_sso-overview",
+      "exports-api_bulk",
+      "onboarding-import_csv",
+      "exports-csv",
+      "exports-gdpr",
+      "onboarding-overview",
+      "refunds-processing_time",
+      "api_limits-overview"
+    ],
+    "vector": [
+      "exports-retention",
+      "exports-overview",
+      "exports-api_bulk",
+      "exports-csv",
+      "refunds-processing_time",
+      "security_sso-overview",
+      "onboarding-import_csv",
+      "api_limits-overview",
+      "security_sso-audit_logs",
+      "exports-gdpr"
+    ]
+  },
+  {
+    "bm25": [
+      "exports-csv",
+      "exports-overview",
+      "teams_seats-guests",
+      "security_sso-audit_logs",
+      "exports-retention",
+      "onboarding-templates",
+      "refunds-processing_time",
+      "onboarding-overview",
+      "onboarding-import_csv",
+      "exports-api_bulk"
+    ],
+    "bm25+rerank": [
+      "exports-csv",
+      "exports-overview",
+      "exports-retention",
+      "security_sso-audit_logs",
+      "onboarding-overview",
+      "onboarding-templates",
+      "teams_seats-guests",
+      "exports-api_bulk",
+      "onboarding-import_csv",
+      "refunds-processing_time"
+    ],
+    "gold": [
+      "exports-csv"
+    ],
+    "id": "q18",
+    "question": "How do I export a report as CSV?",
+    "rrf": [
+      "exports-csv",
+      "exports-overview",
+      "teams_seats-guests",
+      "exports-retention",
+      "security_sso-audit_logs",
+      "refunds-processing_time",
+      "onboarding-templates",
+      "exports-api_bulk",
+      "onboarding-import_csv",
+      "onboarding-overview"
+    ],
+    "rrf+rerank": [
+      "exports-csv",
+      "exports-overview",
+      "exports-retention",
+      "security_sso-audit_logs",
+      "onboarding-overview",
+      "onboarding-templates",
+      "teams_seats-guests",
+      "exports-api_bulk",
+      "onboarding-import_csv",
+      "refunds-processing_time"
+    ],
+    "vector": [
+      "exports-csv",
+      "exports-overview",
+      "exports-retention",
+      "teams_seats-guests",
+      "security_sso-audit_logs",
+      "exports-api_bulk",
+      "refunds-processing_time",
+      "onboarding-import_csv",
+      "onboarding-templates",
+      "onboarding-overview"
+    ]
+  },
+  {
+    "bm25": [
+      "exports-scheduled",
+      "exports-overview",
+      "teams_seats-roles",
+      "integrations-salesforce",
+      "exports-csv",
+      "onboarding-templates",
+      "teams_seats-guests",
+      "refunds-overview",
+      "integrations-custom_api",
+      "teams_seats-overview"
+    ],
+    "bm25+rerank": [
+      "exports-scheduled",
+      "exports-overview",
+      "teams_seats-roles",
+      "exports-csv",
+      "teams_seats-guests",
+      "teams_seats-overview",
+      "integrations-salesforce",
+      "integrations-custom_api",
+      "onboarding-templates",
+      "refunds-overview"
+    ],
+    "gold": [
+      "exports-scheduled"
+    ],
+    "id": "q19",
+    "question": "Can I schedule reports to be emailed?",
+    "rrf": [
+      "exports-scheduled",
+      "exports-overview",
+      "teams_seats-roles",
+      "exports-csv",
+      "integrations-salesforce",
+      "onboarding-templates",
+      "integrations-custom_api",
+      "teams_seats-guests",
+      "refunds-overview",
+      "teams_seats-overview"
+    ],
+    "rrf+rerank": [
+      "exports-scheduled",
+      "exports-overview",
+      "teams_seats-roles",
+      "exports-csv",
+      "teams_seats-guests",
+      "teams_seats-overview",
+      "integrations-salesforce",
+      "integrations-custom_api",
+      "onboarding-templates",
+      "refunds-overview"
+    ],
+    "vector": [
+      "exports-scheduled",
+      "exports-overview",
+      "teams_seats-roles",
+      "exports-csv",
+      "integrations-salesforce",
+      "integrations-custom_api",
+      "onboarding-templates",
+      "teams_seats-guests",
+      "teams_seats-overview",
+      "refunds-overview"
+    ]
+  },
+  {
+    "bm25": [
+      "exports-gdpr",
+      "exports-overview",
+      "refunds-credits",
+      "webhooks-signatures",
+      "api_limits-pro",
+      "onboarding-migration",
+      "teams_seats-guests",
+      "onboarding-overview",
+      "refunds-processing_time",
+      "onboarding-import_csv"
+    ],
+    "bm25+rerank": [
+      "exports-gdpr",
+      "exports-overview",
+      "onboarding-migration",
+      "onboarding-overview",
+      "onboarding-import_csv",
+      "api_limits-pro",
+      "webhooks-signatures",
+      "refunds-credits",
+      "teams_seats-guests",
+      "refunds-processing_time"
+    ],
+    "gold": [
+      "exports-gdpr"
+    ],
+    "id": "q20",
+    "question": "How do I request deletion of my data under GDPR?",
+    "rrf": [
+      "exports-gdpr",
+      "exports-overview",
+      "api_limits-pro",
+      "webhooks-signatures",
+      "refunds-credits",
+      "teams_seats-guests",
+      "onboarding-migration",
+      "refunds-processing_time",
+      "onboarding-overview",
+      "api_limits-overview"
+    ],
+    "rrf+rerank": [
+      "exports-gdpr",
+      "exports-overview",
+      "onboarding-migration",
+      "onboarding-overview",
+      "api_limits-pro",
+      "webhooks-signatures",
+      "refunds-credits",
+      "teams_seats-guests",
+      "api_limits-overview",
+      "refunds-processing_time"
+    ],
+    "vector": [
+      "exports-gdpr",
+      "exports-overview",
+      "api_limits-pro",
+      "teams_seats-guests",
+      "webhooks-signatures",
+      "api_limits-overview",
+      "refunds-credits",
+      "api_limits-growth",
+      "refunds-processing_time",
+      "webhooks-overview"
+    ]
+  },
+  {
+    "bm25": [
+      "integrations-custom_api",
+      "integrations-overview",
+      "integrations-slack",
+      "webhooks-events",
+      "exports-csv",
+      "exports-scheduled",
+      "integrations-hubspot",
+      "billing-overview",
+      "refunds-partial",
+      "refunds-overview"
+    ],
+    "bm25+rerank": [
+      "integrations-custom_api",
+      "integrations-overview",
+      "exports-scheduled",
+      "exports-csv",
+      "billing-overview",
+      "refunds-partial",
+      "refunds-overview",
+      "integrations-slack",
+      "webhooks-events",
+      "integrations-hubspot"
+    ],
+    "gold": [
+      "integrations-overview"
+    ],
+    "id": "q21",
+    "question": "What integrations are available?",
+    "rrf": [
+      "integrations-custom_api",
+      "integrations-overview",
+      "integrations-slack",
+      "exports-scheduled",
+      "webhooks-events",
+      "exports-csv",
+      "billing-overview",
+      "integrations-hubspot",
+      "refunds-partial",
+      "exports-overview"
+    ],
+    "rrf+rerank": [
+      "integrations-custom_api",
+      "integrations-overview",
+      "exports-scheduled",
+      "exports-csv",
+      "billing-overview",
+      "refunds-partial",
+      "exports-overview",
+      "integrations-slack",
+      "webhooks-events",
+      "integrations-hubspot"
+    ],
+    "vector": [
+      "integrations-custom_api",
+      "integrations-overview",
+      "integrations-slack",
+      "exports-scheduled",
+      "exports-csv",
+      "webhooks-events",
+      "billing-overview",
+      "refunds-partial",
+      "exports-overview",
+      "integrations-hubspot"
+    ]
+  },
+  {
+    "bm25": [
+      "integrations-slack",
+      "integrations-overview",
+      "integrations-salesforce",
+      "integrations-hubspot",
+      "refunds-processing_time",
+      "integrations-custom_api",
+      "integrations-zapier",
+      "api_limits-overview",
+      "billing-proration",
+      "webhooks-retries"
+    ],
+    "bm25+rerank": [
+      "integrations-slack",
+      "integrations-overview",
+      "integrations-salesforce",
+      "integrations-hubspot",
+      "integrations-custom_api",
+      "integrations-zapier",
+      "refunds-processing_time",
+      "api_limits-overview",
+      "billing-proration",
+      "webhooks-retries"
+    ],
+    "gold": [
+      "integrations-slack"
+    ],
+    "id": "q22",
+    "question": "How does the Slack integration work?",
+    "rrf": [
+      "integrations-slack",
+      "integrations-overview",
+      "integrations-salesforce",
+      "integrations-hubspot",
+      "refunds-processing_time",
+      "integrations-custom_api",
+      "api_limits-overview",
+      "integrations-zapier",
+      "api_limits-growth",
+      "billing-proration"
+    ],
+    "rrf+rerank": [
+      "integrations-slack",
+      "integrations-overview",
+      "integrations-salesforce",
+      "integrations-hubspot",
+      "integrations-custom_api",
+      "integrations-zapier",
+      "refunds-processing_time",
+      "api_limits-overview",
+      "api_limits-growth",
+      "billing-proration"
+    ],
+    "vector": [
+      "integrations-slack",
+      "integrations-overview",
+      "integrations-salesforce",
+      "integrations-hubspot",
+      "refunds-processing_time",
+      "api_limits-overview",
+      "integrations-custom_api",
+      "integrations-zapier",
+      "api_limits-growth",
+      "api_limits-free"
+    ]
+  },
+  {
+    "bm25": [
+      "integrations-salesforce",
+      "integrations-overview",
+      "security_sso-overview",
+      "integrations-zapier",
+      "integrations-hubspot",
+      "teams_seats-guests",
+      "pricing-overview",
+      "onboarding-import_csv",
+      "refunds-policy_30day",
+      "webhooks-payloads"
+    ],
+    "bm25+rerank": [
+      "integrations-salesforce",
+      "integrations-overview",
+      "security_sso-overview",
+      "pricing-overview",
+      "integrations-hubspot",
+      "integrations-zapier",
+      "teams_seats-guests",
+      "onboarding-import_csv",
+      "refunds-policy_30day",
+      "webhooks-payloads"
+    ],
+    "gold": [
+      "integrations-salesforce"
+    ],
+    "id": "q23",
+    "question": "Does Northwind sync with Salesforce?",
+    "rrf": [
+      "integrations-salesforce",
+      "integrations-overview",
+      "security_sso-overview",
+      "integrations-hubspot",
+      "integrations-zapier",
+      "pricing-overview",
+      "teams_seats-guests",
+      "onboarding-import_csv",
+      "refunds-policy_30day",
+      "webhooks-payloads"
+    ],
+    "rrf+rerank": [
+      "integrations-salesforce",
+      "integrations-overview",
+      "security_sso-overview",
+      "pricing-overview",
+      "integrations-hubspot",
+      "integrations-zapier",
+      "teams_seats-guests",
+      "onboarding-import_csv",
+      "refunds-policy_30day",
+      "webhooks-payloads"
+    ],
+    "vector": [
+      "integrations-salesforce",
+      "integrations-overview",
+      "integrations-hubspot",
+      "security_sso-overview",
+      "integrations-zapier",
+      "pricing-overview",
+      "teams_seats-guests",
+      "onboarding-import_csv",
+      "security_sso-scim",
+      "refunds-policy_30day"
+    ]
+  },
+  {
+    "bm25": [
+      "integrations-hubspot",
+      "integrations-overview",
+      "integrations-salesforce",
+      "refunds-processing_time",
+      "api_limits-overview",
+      "security_sso-overview"
+    ],
+    "bm25+rerank": [
+      "integrations-hubspot",
+      "integrations-overview",
+      "integrations-salesforce",
+      "security_sso-overview",
+      "refunds-processing_time",
+      "api_limits-overview"
+    ],
+    "gold": [
+      "integrations-hubspot"
+    ],
+    "id": "q24",
+    "question": "How often does HubSpot sync contacts?",
+    "rrf": [
+      "integrations-hubspot",
+      "integrations-overview",
+      "integrations-salesforce",
+      "refunds-processing_time",
+      "api_limits-overview",
+      "security_sso-overview",
+      "security_sso-scim"
+    ],
+    "rrf+rerank": [
+      "integrations-hubspot",
+      "integrations-overview",
+      "integrations-salesforce",
+      "security_sso-overview",
+      "refunds-processing_time",
+      "api_limits-overview",
+      "security_sso-scim"
+    ],
+    "vector": [
+      "integrations-hubspot",
+      "integrations-overview",
+      "integrations-salesforce",
+      "refunds-processing_time",
+      "api_limits-overview",
+      "security_sso-overview",
+      "security_sso-scim"
+    ]
+  },
+  {
+    "bm25": [
+      "refunds-overview",
+      "refunds-credits",
+      "refunds-processing_time",
+      "api_limits-growth",
+      "integrations-salesforce",
+      "webhooks-signatures",
+      "refunds-chargebacks",
+      "api_limits-pro",
+      "pricing-overview",
+      "integrations-custom_api"
+    ],
+    "bm25+rerank": [
+      "refunds-overview",
+      "refunds-credits",
+      "refunds-processing_time",
+      "api_limits-growth",
+      "pricing-overview",
+      "integrations-custom_api",
+      "api_limits-pro",
+      "integrations-salesforce",
+      "refunds-chargebacks",
+      "webhooks-signatures"
+    ],
+    "gold": [
+      "refunds-overview"
+    ],
+    "id": "q25",
+    "question": "What is the refund policy?",
+    "rrf": [
+      "refunds-overview",
+      "refunds-credits",
+      "refunds-processing_time",
+      "api_limits-growth",
+      "integrations-salesforce",
+      "api_limits-pro",
+      "pricing-overview",
+      "pricing-enterprise",
+      "refunds-chargebacks",
+      "webhooks-signatures"
+    ],
+    "rrf+rerank": [
+      "refunds-overview",
+      "refunds-credits",
+      "refunds-processing_time",
+      "api_limits-growth",
+      "pricing-enterprise",
+      "pricing-overview",
+      "api_limits-pro",
+      "integrations-salesforce",
+      "refunds-chargebacks",
+      "webhooks-signatures"
+    ],
+    "vector": [
+      "refunds-overview",
+      "refunds-credits",
+      "refunds-processing_time",
+      "api_limits-growth",
+      "api_limits-pro",
+      "pricing-enterprise",
+      "integrations-salesforce",
+      "pricing-overview",
+      "integrations-custom_api",
+      "billing-failed_payments"
+    ]
+  },
+  {
+    "bm25": [
+      "refunds-processing_time",
+      "refunds-credits",
+      "refunds-overview",
+      "api_limits-overview",
+      "integrations-zapier",
+      "refunds-chargebacks",
+      "teams_seats-overview",
+      "teams_seats-remove_seat",
+      "onboarding-import_csv",
+      "webhooks-overview"
+    ],
+    "bm25+rerank": [
+      "refunds-processing_time",
+      "refunds-overview",
+      "refunds-credits",
+      "api_limits-overview",
+      "integrations-zapier",
+      "refunds-chargebacks",
+      "teams_seats-overview",
+      "onboarding-import_csv",
+      "teams_seats-remove_seat",
+      "webhooks-overview"
+    ],
+    "gold": [
+      "refunds-processing_time"
+    ],
+    "id": "q26",
+    "question": "How long does a refund take to process?",
+    "rrf": [
+      "refunds-processing_time",
+      "refunds-credits",
+      "refunds-overview",
+      "api_limits-overview",
+      "integrations-zapier",
+      "refunds-chargebacks",
+      "teams_seats-overview",
+      "onboarding-import_csv",
+      "teams_seats-remove_seat",
+      "webhooks-overview"
+    ],
+    "rrf+rerank": [
+      "refunds-processing_time",
+      "refunds-overview",
+      "refunds-credits",
+      "api_limits-overview",
+      "integrations-zapier",
+      "refunds-chargebacks",
+      "teams_seats-overview",
+      "onboarding-import_csv",
+      "teams_seats-remove_seat",
+      "webhooks-overview"
+    ],
+    "vector": [
+      "refunds-processing_time",
+      "refunds-credits",
+      "refunds-overview",
+      "api_limits-overview",
+      "integrations-zapier",
+      "refunds-chargebacks",
+      "teams_seats-overview",
+      "onboarding-import_csv",
+      "teams_seats-remove_seat",
+      "webhooks-overview"
+    ]
+  },
+  {
+    "bm25": [
+      "refunds-overview",
+      "refunds-partial",
+      "refunds-processing_time",
+      "refunds-credits",
+      "billing-failed_payments",
+      "onboarding-overview",
+      "onboarding-import_csv",
+      "api_limits-pro",
+      "security_sso-two_factor",
+      "webhooks-overview"
+    ],
+    "bm25+rerank": [
+      "refunds-overview",
+      "refunds-partial",
+      "refunds-processing_time",
+      "refunds-credits",
+      "billing-failed_payments",
+      "onboarding-import_csv",
+      "onboarding-overview",
+      "api_limits-pro",
+      "security_sso-two_factor",
+      "webhooks-overview"
+    ],
+    "gold": [
+      "refunds-partial"
+    ],
+    "id": "q27",
+    "question": "Can I get a partial refund if I downgrade?",
+    "rrf": [
+      "refunds-overview",
+      "refunds-partial",
+      "refunds-processing_time",
+      "refunds-credits",
+      "billing-failed_payments",
+      "onboarding-import_csv",
+      "onboarding-overview",
+      "teams_seats-seat_limits",
+      "api_limits-starter",
+      "api_limits-pro"
+    ],
+    "rrf+rerank": [
+      "refunds-overview",
+      "refunds-partial",
+      "refunds-processing_time",
+      "refunds-credits",
+      "billing-failed_payments",
+      "onboarding-import_csv",
+      "onboarding-overview",
+      "teams_seats-seat_limits",
+      "api_limits-starter",
+      "api_limits-pro"
+    ],
+    "vector": [
+      "refunds-partial",
+      "refunds-overview",
+      "refunds-processing_time",
+      "refunds-credits",
+      "billing-failed_payments",
+      "teams_seats-seat_limits",
+      "api_limits-starter",
+      "security_sso-audit_logs",
+      "pricing-overview",
+      "onboarding-import_csv"
+    ]
+  },
+  {
+    "bm25": [
+      "refunds-chargebacks",
+      "webhooks-retries",
+      "webhooks-overview",
+      "refunds-overview",
+      "onboarding-import_csv",
+      "billing-failed_payments",
+      "exports-csv",
+      "onboarding-overview",
+      "webhooks-signatures",
+      "api_limits-pro"
+    ],
+    "bm25+rerank": [
+      "refunds-chargebacks",
+      "refunds-overview",
+      "webhooks-retries",
+      "webhooks-overview",
+      "exports-csv",
+      "onboarding-import_csv",
+      "onboarding-overview",
+      "billing-failed_payments",
+      "api_limits-pro",
+      "webhooks-signatures"
+    ],
+    "gold": [
+      "refunds-chargebacks"
+    ],
+    "id": "q28",
+    "question": "What happens if I file a chargeback?",
+    "rrf": [
+      "refunds-chargebacks",
+      "webhooks-retries",
+      "webhooks-overview",
+      "refunds-overview",
+      "onboarding-import_csv",
+      "exports-csv",
+      "billing-failed_payments",
+      "onboarding-overview",
+      "exports-overview",
+      "api_limits-pro"
+    ],
+    "rrf+rerank": [
+      "refunds-chargebacks",
+      "refunds-overview",
+      "webhooks-retries",
+      "webhooks-overview",
+      "exports-csv",
+      "onboarding-import_csv",
+      "exports-overview",
+      "onboarding-overview",
+      "billing-failed_payments",
+      "api_limits-pro"
+    ],
+    "vector": [
+      "refunds-chargebacks",
+      "webhooks-retries",
+      "webhooks-overview",
+      "refunds-overview",
+      "exports-csv",
+      "onboarding-import_csv",
+      "billing-failed_payments",
+      "billing-overview",
+      "exports-overview",
+      "onboarding-overview"
+    ]
+  },
+  {
+    "bm25": [
+      "refunds-processing_time",
+      "onboarding-overview",
+      "teams_seats-guests",
+      "pricing-starter",
+      "billing-failed_payments",
+      "onboarding-import_csv",
+      "api_limits-overview",
+      "pricing-overview"
+    ],
+    "bm25+rerank": [
+      "onboarding-overview",
+      "refunds-processing_time",
+      "pricing-starter",
+      "onboarding-import_csv",
+      "pricing-overview",
+      "billing-failed_payments",
+      "teams_seats-guests",
+      "api_limits-overview"
+    ],
+    "gold": [
+      "onboarding-overview"
+    ],
+    "id": "q29",
+    "question": "How do I get started?",
+    "rrf": [
+      "onboarding-overview",
+      "refunds-processing_time",
+      "pricing-starter",
+      "teams_seats-guests",
+      "onboarding-import_csv",
+      "billing-failed_payments",
+      "pricing-overview",
+      "api_limits-overview",
+      "refunds-policy_30day",
+      "integrations-zapier"
+    ],
+    "rrf+rerank": [
+      "onboarding-overview",
+      "refunds-processing_time",
+      "pricing-starter",
+      "onboarding-import_csv",
+      "pricing-overview",
+      "billing-failed_payments",
+      "teams_seats-guests",
+      "api_limits-overview",
+      "refunds-policy_30day",
+      "integrations-zapier"
+    ],
+    "vector": [
+      "onboarding-overview",
+      "refunds-processing_time",
+      "pricing-starter",
+      "teams_seats-guests",
+      "onboarding-import_csv",
+      "pricing-overview",
+      "api_limits-overview",
+      "billing-failed_payments",
+      "refunds-policy_30day",
+      "integrations-zapier"
+    ]
+  },
+  {
+    "bm25": [
+      "onboarding-import_csv",
+      "onboarding-overview",
+      "exports-csv",
+      "exports-overview",
+      "onboarding-checklist",
+      "teams_seats-guests",
+      "exports-gdpr",
+      "security_sso-audit_logs",
+      "onboarding-migration",
+      "exports-retention"
+    ],
+    "bm25+rerank": [
+      "onboarding-import_csv",
+      "onboarding-overview",
+      "exports-overview",
+      "exports-csv",
+      "onboarding-checklist",
+      "onboarding-migration",
+      "security_sso-audit_logs",
+      "exports-gdpr",
+      "exports-retention",
+      "teams_seats-guests"
+    ],
+    "gold": [
+      "onboarding-import_csv"
+    ],
+    "id": "q30",
+    "question": "How do I import data from a CSV file?",
+    "rrf": [
+      "onboarding-import_csv",
+      "onboarding-overview",
+      "exports-csv",
+      "exports-overview",
+      "onboarding-checklist",
+      "teams_seats-guests",
+      "onboarding-migration",
+      "exports-gdpr",
+      "refunds-processing_time",
+      "security_sso-audit_logs"
+    ],
+    "rrf+rerank": [
+      "onboarding-import_csv",
+      "onboarding-overview",
+      "exports-overview",
+      "exports-csv",
+      "onboarding-checklist",
+      "onboarding-migration",
+      "security_sso-audit_logs",
+      "exports-gdpr",
+      "teams_seats-guests",
+      "refunds-processing_time"
+    ],
+    "vector": [
+      "onboarding-import_csv",
+      "onboarding-overview",
+      "exports-csv",
+      "exports-overview",
+      "onboarding-migration",
+      "teams_seats-guests",
+      "onboarding-checklist",
+      "refunds-processing_time",
+      "billing-taxes",
+      "api_limits-overview"
+    ]
+  },
+  {
+    "bm25": [
+      "onboarding-invite_team",
+      "teams_seats-guests",
+      "onboarding-overview",
+      "refunds-processing_time",
+      "onboarding-checklist",
+      "refunds-chargebacks",
+      "security_sso-saml",
+      "api_limits-overview",
+      "exports-scheduled",
+      "webhooks-endpoints"
+    ],
+    "bm25+rerank": [
+      "onboarding-invite_team",
+      "onboarding-overview",
+      "onboarding-checklist",
+      "teams_seats-guests",
+      "webhooks-endpoints",
+      "exports-scheduled",
+      "refunds-chargebacks",
+      "security_sso-saml",
+      "refunds-processing_time",
+      "api_limits-overview"
+    ],
+    "gold": [
+      "onboarding-invite_team"
+    ],
+    "id": "q31",
+    "question": "How do I invite teammates to my workspace?",
+    "rrf": [
+      "onboarding-invite_team",
+      "teams_seats-guests",
+      "onboarding-overview",
+      "refunds-processing_time",
+      "onboarding-checklist",
+      "api_limits-overview",
+      "refunds-chargebacks",
+      "webhooks-endpoints",
+      "exports-scheduled",
+      "security_sso-saml"
+    ],
+    "rrf+rerank": [
+      "onboarding-invite_team",
+      "onboarding-overview",
+      "onboarding-checklist",
+      "teams_seats-guests",
+      "webhooks-endpoints",
+      "exports-scheduled",
+      "refunds-chargebacks",
+      "security_sso-saml",
+      "refunds-processing_time",
+      "api_limits-overview"
+    ],
+    "vector": [
+      "onboarding-invite_team",
+      "teams_seats-guests",
+      "onboarding-overview",
+      "refunds-processing_time",
+      "onboarding-checklist",
+      "teams_seats-add_seat",
+      "api_limits-overview",
+      "webhooks-endpoints",
+      "teams_seats-seat_limits",
+      "exports-scheduled"
+    ]
+  },
+  {
+    "bm25": [
+      "refunds-processing_time",
+      "onboarding-migration",
+      "onboarding-overview",
+      "api_limits-overview",
+      "onboarding-import_csv",
+      "security_sso-scim",
+      "integrations-slack",
+      "onboarding-invite_team",
+      "exports-csv",
+      "api_limits-growth"
+    ],
+    "bm25+rerank": [
+      "refunds-processing_time",
+      "onboarding-migration",
+      "onboarding-overview",
+      "api_limits-overview",
+      "onboarding-import_csv",
+      "onboarding-invite_team",
+      "security_sso-scim",
+      "integrations-slack",
+      "api_limits-growth",
+      "exports-csv"
+    ],
+    "gold": [
+      "onboarding-migration"
+    ],
+    "id": "q32",
+    "question": "How long does migrating from Mixpanel take?",
+    "rrf": [
+      "refunds-processing_time",
+      "onboarding-migration",
+      "onboarding-overview",
+      "api_limits-overview",
+      "onboarding-import_csv",
+      "security_sso-scim",
+      "onboarding-invite_team",
+      "integrations-slack",
+      "api_limits-growth",
+      "exports-csv"
+    ],
+    "rrf+rerank": [
+      "refunds-processing_time",
+      "onboarding-migration",
+      "onboarding-overview",
+      "api_limits-overview",
+      "onboarding-import_csv",
+      "onboarding-invite_team",
+      "security_sso-scim",
+      "integrations-slack",
+      "api_limits-growth",
+      "exports-csv"
+    ],
+    "vector": [
+      "refunds-processing_time",
+      "onboarding-migration",
+      "onboarding-overview",
+      "api_limits-overview",
+      "onboarding-import_csv",
+      "onboarding-invite_team",
+      "security_sso-scim",
+      "integrations-slack",
+      "api_limits-growth",
+      "api_limits-pro"
+    ]
+  },
+  {
+    "bm25": [
+      "teams_seats-guests",
+      "webhooks-overview",
+      "webhooks-endpoints",
+      "refunds-processing_time",
+      "api_limits-overview"
+    ],
+    "bm25+rerank": [
+      "webhooks-overview",
+      "webhooks-endpoints",
+      "teams_seats-guests",
+      "refunds-processing_time",
+      "api_limits-overview"
+    ],
+    "gold": [
+      "webhooks-overview"
+    ],
+    "id": "q33",
+    "question": "How do webhooks work?",
+    "rrf": [
+      "teams_seats-guests",
+      "webhooks-overview",
+      "webhooks-endpoints",
+      "refunds-processing_time",
+      "api_limits-overview"
+    ],
+    "rrf+rerank": [
+      "webhooks-overview",
+      "webhooks-endpoints",
+      "teams_seats-guests",
+      "refunds-processing_time",
+      "api_limits-overview"
+    ],
+    "vector": [
+      "webhooks-overview",
+      "teams_seats-guests",
+      "webhooks-endpoints",
+      "refunds-processing_time",
+      "api_limits-overview"
+    ]
+  },
+  {
+    "bm25": [
+      "webhooks-events",
+      "webhooks-overview",
+      "webhooks-payloads",
+      "webhooks-retries",
+      "webhooks-signatures",
+      "webhooks-endpoints",
+      "exports-csv",
+      "exports-scheduled",
+      "integrations-hubspot",
+      "billing-overview"
+    ],
+    "bm25+rerank": [
+      "webhooks-events",
+      "webhooks-overview",
+      "webhooks-endpoints",
+      "webhooks-payloads",
+      "webhooks-retries",
+      "webhooks-signatures",
+      "exports-scheduled",
+      "exports-csv",
+      "billing-overview",
+      "integrations-hubspot"
+    ],
+    "gold": [
+      "webhooks-events"
+    ],
+    "id": "q34",
+    "question": "What webhook events are available?",
+    "rrf": [
+      "webhooks-events",
+      "webhooks-overview",
+      "webhooks-payloads",
+      "webhooks-endpoints",
+      "webhooks-retries",
+      "webhooks-signatures",
+      "pricing-growth",
+      "exports-csv",
+      "exports-scheduled",
+      "pricing-starter"
+    ],
+    "rrf+rerank": [
+      "webhooks-events",
+      "webhooks-overview",
+      "webhooks-endpoints",
+      "webhooks-payloads",
+      "webhooks-retries",
+      "webhooks-signatures",
+      "exports-scheduled",
+      "exports-csv",
+      "pricing-growth",
+      "pricing-starter"
+    ],
+    "vector": [
+      "webhooks-events",
+      "webhooks-overview",
+      "webhooks-endpoints",
+      "webhooks-payloads",
+      "webhooks-retries",
+      "webhooks-signatures",
+      "pricing-growth",
+      "pricing-starter",
+      "pricing-enterprise",
+      "pricing-pro"
+    ]
+  },
+  {
+    "bm25": [
+      "webhooks-overview",
+      "teams_seats-guests",
+      "webhooks-endpoints",
+      "integrations-zapier",
+      "onboarding-import_csv",
+      "webhooks-payloads",
+      "webhooks-signatures",
+      "integrations-overview",
+      "webhooks-events",
+      "webhooks-retries"
+    ],
+    "bm25+rerank": [
+      "webhooks-overview",
+      "webhooks-signatures",
+      "webhooks-endpoints",
+      "webhooks-events",
+      "webhooks-payloads",
+      "webhooks-retries",
+      "teams_seats-guests",
+      "integrations-zapier",
+      "integrations-overview",
+      "onboarding-import_csv"
+    ],
+    "gold": [
+      "webhooks-signatures"
+    ],
+    "id": "q35",
+    "question": "How do I verify a webhook really came from Northwind?",
+    "rrf": [
+      "webhooks-overview",
+      "teams_seats-guests",
+      "webhooks-endpoints",
+      "webhooks-signatures",
+      "integrations-zapier",
+      "webhooks-payloads",
+      "api_limits-overview",
+      "webhooks-events",
+      "onboarding-import_csv",
+      "refunds-processing_time"
+    ],
+    "rrf+rerank": [
+      "webhooks-overview",
+      "webhooks-signatures",
+      "webhooks-endpoints",
+      "webhooks-events",
+      "webhooks-payloads",
+      "teams_seats-guests",
+      "integrations-zapier",
+      "onboarding-import_csv",
+      "api_limits-overview",
+      "refunds-processing_time"
+    ],
+    "vector": [
+      "webhooks-overview",
+      "teams_seats-guests",
+      "webhooks-signatures",
+      "api_limits-overview",
+      "webhooks-endpoints",
+      "integrations-zapier",
+      "refunds-processing_time",
+      "webhooks-events",
+      "webhooks-payloads",
+      "webhooks-retries"
+    ]
+  },
+  {
+    "bm25": [
+      "webhooks-retries",
+      "webhooks-overview",
+      "webhooks-endpoints",
+      "billing-overview",
+      "api_limits-overview",
+      "webhooks-events",
+      "webhooks-payloads",
+      "refunds-processing_time",
+      "billing-failed_payments",
+      "webhooks-signatures"
+    ],
+    "bm25+rerank": [
+      "webhooks-retries",
+      "webhooks-overview",
+      "webhooks-endpoints",
+      "billing-failed_payments",
+      "billing-overview",
+      "api_limits-overview",
+      "webhooks-events",
+      "webhooks-payloads",
+      "webhooks-signatures",
+      "refunds-processing_time"
+    ],
+    "gold": [
+      "webhooks-retries"
+    ],
+    "id": "q36",
+    "question": "How many times are failed webhook deliveries retried?",
+    "rrf": [
+      "webhooks-retries",
+      "webhooks-overview",
+      "webhooks-endpoints",
+      "api_limits-overview",
+      "billing-overview",
+      "billing-failed_payments",
+      "webhooks-events",
+      "webhooks-payloads",
+      "refunds-processing_time",
+      "webhooks-signatures"
+    ],
+    "rrf+rerank": [
+      "webhooks-retries",
+      "webhooks-overview",
+      "webhooks-endpoints",
+      "billing-failed_payments",
+      "billing-overview",
+      "api_limits-overview",
+      "webhooks-events",
+      "webhooks-payloads",
+      "webhooks-signatures",
+      "refunds-processing_time"
+    ],
+    "vector": [
+      "webhooks-retries",
+      "webhooks-overview",
+      "billing-failed_payments",
+      "api_limits-overview",
+      "webhooks-endpoints",
+      "billing-overview",
+      "webhooks-events",
+      "refunds-processing_time",
+      "webhooks-payloads",
+      "webhooks-signatures"
+    ]
+  },
+  {
+    "bm25": [
+      "teams_seats-overview",
+      "pricing-growth",
+      "pricing-pro",
+      "teams_seats-guests",
+      "teams_seats-seat_limits",
+      "teams_seats-add_seat",
+      "refunds-processing_time",
+      "api_limits-growth",
+      "pricing-starter",
+      "pricing-enterprise"
+    ],
+    "bm25+rerank": [
+      "teams_seats-overview",
+      "pricing-growth",
+      "pricing-pro",
+      "teams_seats-seat_limits",
+      "teams_seats-add_seat",
+      "api_limits-growth",
+      "pricing-starter",
+      "pricing-enterprise",
+      "teams_seats-guests",
+      "refunds-processing_time"
+    ],
+    "gold": [
+      "teams_seats-overview"
+    ],
+    "id": "q37",
+    "question": "How do seats and teams work?",
+    "rrf": [
+      "teams_seats-overview",
+      "pricing-growth",
+      "teams_seats-seat_limits",
+      "teams_seats-guests",
+      "pricing-pro",
+      "teams_seats-add_seat",
+      "refunds-processing_time",
+      "api_limits-growth",
+      "pricing-starter",
+      "api_limits-overview"
+    ],
+    "rrf+rerank": [
+      "teams_seats-overview",
+      "pricing-growth",
+      "pricing-pro",
+      "teams_seats-seat_limits",
+      "teams_seats-add_seat",
+      "api_limits-growth",
+      "pricing-starter",
+      "teams_seats-guests",
+      "refunds-processing_time",
+      "api_limits-overview"
+    ],
+    "vector": [
+      "teams_seats-overview",
+      "teams_seats-seat_limits",
+      "teams_seats-guests",
+      "pricing-growth",
+      "pricing-pro",
+      "teams_seats-add_seat",
+      "refunds-processing_time",
+      "api_limits-growth",
+      "api_limits-overview",
+      "pricing-starter"
+    ]
+  },
+  {
+    "bm25": [
+      "teams_seats-add_seat",
+      "teams_seats-overview",
+      "refunds-processing_time",
+      "teams_seats-seat_limits",
+      "teams_seats-remove_seat",
+      "billing-invoices",
+      "teams_seats-guests",
+      "security_sso-two_factor",
+      "webhooks-payloads",
+      "onboarding-invite_team"
+    ],
+    "bm25+rerank": [
+      "teams_seats-add_seat",
+      "teams_seats-overview",
+      "teams_seats-seat_limits",
+      "teams_seats-remove_seat",
+      "refunds-processing_time",
+      "billing-invoices",
+      "teams_seats-guests",
+      "security_sso-two_factor",
+      "webhooks-payloads",
+      "onboarding-invite_team"
+    ],
+    "gold": [
+      "teams_seats-add_seat"
+    ],
+    "id": "q38",
+    "question": "How much does an extra seat cost?",
+    "rrf": [
+      "teams_seats-add_seat",
+      "teams_seats-overview",
+      "teams_seats-seat_limits",
+      "refunds-processing_time",
+      "teams_seats-remove_seat",
+      "billing-invoices",
+      "security_sso-two_factor",
+      "teams_seats-guests",
+      "webhooks-payloads",
+      "api_limits-overview"
+    ],
+    "rrf+rerank": [
+      "teams_seats-add_seat",
+      "teams_seats-overview",
+      "teams_seats-seat_limits",
+      "teams_seats-remove_seat",
+      "refunds-processing_time",
+      "billing-invoices",
+      "teams_seats-guests",
+      "security_sso-two_factor",
+      "api_limits-overview",
+      "webhooks-payloads"
+    ],
+    "vector": [
+      "teams_seats-add_seat",
+      "teams_seats-overview",
+      "teams_seats-seat_limits",
+      "teams_seats-remove_seat",
+      "refunds-processing_time",
+      "security_sso-two_factor",
+      "billing-proration",
+      "billing-invoices",
+      "security_sso-scim",
+      "api_limits-overview"
+    ]
+  },
+  {
+    "bm25": [
+      "teams_seats-roles",
+      "teams_seats-overview",
+      "security_sso-overview",
+      "billing-proration",
+      "security_sso-two_factor",
+      "billing-overview",
+      "integrations-salesforce",
+      "pricing-overview",
+      "exports-api_bulk",
+      "pricing-enterprise"
+    ],
+    "bm25+rerank": [
+      "teams_seats-roles",
+      "teams_seats-overview",
+      "security_sso-overview",
+      "billing-overview",
+      "billing-proration",
+      "security_sso-two_factor",
+      "pricing-enterprise",
+      "pricing-overview",
+      "integrations-salesforce",
+      "exports-api_bulk"
+    ],
+    "gold": [
+      "teams_seats-roles"
+    ],
+    "id": "q39",
+    "question": "What is the difference between admin, editor, and viewer roles?",
+    "rrf": [
+      "teams_seats-roles",
+      "teams_seats-overview",
+      "security_sso-overview",
+      "billing-proration",
+      "billing-overview",
+      "security_sso-two_factor",
+      "integrations-salesforce",
+      "pricing-overview",
+      "pricing-enterprise",
+      "api_limits-pro"
+    ],
+    "rrf+rerank": [
+      "teams_seats-roles",
+      "teams_seats-overview",
+      "security_sso-overview",
+      "billing-overview",
+      "billing-proration",
+      "security_sso-two_factor",
+      "pricing-enterprise",
+      "pricing-overview",
+      "api_limits-pro",
+      "integrations-salesforce"
+    ],
+    "vector": [
+      "teams_seats-roles",
+      "teams_seats-overview",
+      "security_sso-overview",
+      "billing-proration",
+      "billing-overview",
+      "security_sso-two_factor",
+      "api_limits-growth",
+      "api_limits-pro",
+      "pricing-enterprise",
+      "integrations-salesforce"
+    ]
+  },
+  {
+    "bm25": [
+      "teams_seats-seat_limits",
+      "api_limits-overview",
+      "teams_seats-overview",
+      "pricing-pro",
+      "pricing-enterprise",
+      "teams_seats-add_seat",
+      "api_limits-pro",
+      "pricing-starter",
+      "pricing-growth",
+      "refunds-processing_time"
+    ],
+    "bm25+rerank": [
+      "teams_seats-seat_limits",
+      "api_limits-overview",
+      "pricing-pro",
+      "teams_seats-overview",
+      "api_limits-pro",
+      "pricing-enterprise",
+      "teams_seats-add_seat",
+      "pricing-growth",
+      "pricing-starter",
+      "refunds-processing_time"
+    ],
+    "gold": [
+      "teams_seats-seat_limits"
+    ],
+    "id": "q40",
+    "question": "How many seats does the Pro plan include?",
+    "rrf": [
+      "teams_seats-seat_limits",
+      "api_limits-overview",
+      "teams_seats-overview",
+      "pricing-pro",
+      "teams_seats-add_seat",
+      "pricing-enterprise",
+      "api_limits-pro",
+      "refunds-processing_time",
+      "pricing-starter",
+      "pricing-growth"
+    ],
+    "rrf+rerank": [
+      "teams_seats-seat_limits",
+      "api_limits-overview",
+      "pricing-pro",
+      "teams_seats-overview",
+      "api_limits-pro",
+      "pricing-enterprise",
+      "teams_seats-add_seat",
+      "pricing-growth",
+      "pricing-starter",
+      "refunds-processing_time"
+    ],
+    "vector": [
+      "teams_seats-seat_limits",
+      "api_limits-overview",
+      "teams_seats-overview",
+      "pricing-pro",
+      "teams_seats-add_seat",
+      "refunds-processing_time",
+      "pricing-enterprise",
+      "api_limits-pro",
+      "pricing-growth",
+      "pricing-starter"
+    ]
+  }
+]

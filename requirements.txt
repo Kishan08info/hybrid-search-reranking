@@ -1,0 +1,2 @@
+# Tests only; the search code itself is stdlib-only.
+pytest>=8
